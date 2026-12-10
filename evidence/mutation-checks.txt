@@ -1,0 +1,5 @@
+DETECTED overbook one seat: Exception in thread "main" java.lang.AssertionError: FAIL full capacity and duplicates
+DETECTED promote an ineligible learner: Exception in thread "main" java.lang.AssertionError: FAIL skip ineligible head and rejoin at tail
+DETECTED promote most recently waiting first: Exception in thread "main" java.lang.AssertionError: FAIL FIFO promotion and queue order
+DETECTED omit waitlist removal on promotion: Exception in thread "main" java.lang.AssertionError: FAIL FIFO promotion and queue order
+All 4 deliberately broken variants detected; submitted source unchanged.

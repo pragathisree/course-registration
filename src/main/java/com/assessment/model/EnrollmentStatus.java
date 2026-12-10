@@ -1,0 +1,6 @@
+package com.assessment.model;
+
+public enum EnrollmentStatus {
+    ENROLLED, WAITLISTED, ALREADY_ENROLLED, ALREADY_WAITLISTED,
+    INELIGIBLE, INVALID_LEARNER, DROPPED, NOT_ENROLLED
+}

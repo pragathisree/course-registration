@@ -1,0 +1,21 @@
+
+=== Scenario 1: Normal FIFO ===
+Enroll A: EnrollmentResult[status=ENROLLED, promoted=Optional.empty]
+Enroll B: EnrollmentResult[status=WAITLISTED, promoted=Optional.empty]
+Enroll C: EnrollmentResult[status=WAITLISTED, promoted=Optional.empty]
+Duplicate A: EnrollmentResult[status=ALREADY_ENROLLED, promoted=Optional.empty]
+Duplicate B: EnrollmentResult[status=ALREADY_WAITLISTED, promoted=Optional.empty]
+Enroll D: EnrollmentResult[status=INELIGIBLE, promoted=Optional.empty]
+Before drop: CourseSnapshot[course=Course[id=CS101, capacity=1], enrolled=[A], waiting=[B, C]]
+Drop A: EnrollmentResult[status=DROPPED, promoted=Optional[B]]
+Repeated drop A: EnrollmentResult[status=NOT_ENROLLED, promoted=Optional.empty]
+Final state: CourseSnapshot[course=Course[id=CS101, capacity=1], enrolled=[B], waiting=[C]]
+
+=== Scenario 2: Skip Ineligible Learner ===
+Enroll A: EnrollmentResult[status=ENROLLED, promoted=Optional.empty]
+Enroll B: EnrollmentResult[status=WAITLISTED, promoted=Optional.empty]
+Enroll C: EnrollmentResult[status=WAITLISTED, promoted=Optional.empty]
+Learner B is now ineligible.
+Before drop: CourseSnapshot[course=Course[id=CS101, capacity=1], enrolled=[A], waiting=[B, C]]
+Drop A: EnrollmentResult[status=DROPPED, promoted=Optional[C]]
+Final state: CourseSnapshot[course=Course[id=CS101, capacity=1], enrolled=[C], waiting=[]]

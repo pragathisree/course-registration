@@ -1,0 +1,20 @@
+Assistant environment verification
+openjdk version "21.0.12.1" 2026-08-18
+OpenJDK Runtime Environment (build 21.0.12.1+1-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.12.1+1-1-deb13u1-Debian, mixed mode, sharing)
+javac 21.0.12.1
+PASS available capacity
+PASS full capacity and duplicates
+PASS FIFO promotion and queue order
+PASS prerequisite failure with and without capacity
+PASS skip ineligible head and rejoin at tail
+PASS all waiting ineligible
+PASS invalid and repeated drops leave state unchanged
+PASS drop without waitlist and re-enrollment
+PASS prerequisite restored before promotion
+PASS existing enrollment grandfathered
+PASS constructor and immutable snapshots
+PASS concurrent enrollments and duplicates (20 rounds)
+PASS concurrent duplicate drops (20 rounds)
+PASS concurrent drop and new enrollment (20 rounds)
+Passed 14 tests
